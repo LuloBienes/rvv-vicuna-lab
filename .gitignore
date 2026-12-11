@@ -1,0 +1,34 @@
+# Conjunto de limitaciones para evitar que esto se termine llenando de basura
+# Archivos de compilacion RISC-V y simulaciones
+*.elf
+*.vmem
+*.o
+*.bin
+*.vcd
+*.fst
+obj_dir/
+progs.txt
+
+# Repositorios externos y toolchain
+vicuna/
+vicuna2_env/
+verilator/
+rvv/
+Nucleos/
+
+# Archivos temporales de LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.syntex.gz
+paper/*.pdf
+
+# Python / sistema
+__pycache__/
+*.pyc
+.DS_Store
